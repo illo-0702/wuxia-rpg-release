@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <title>무협 RPG 시험판 다운로드</title>
+  <style>
+    :root {
+      --bg: #14161a;
+      --panel: #1b1e24;
+      --line: #303641;
+      --text: #eceef2;
+      --dim: #9aa3b2;
+      --accent: #d9b46c;
+      --accent-dark: #2a2417;
+      --bad: #e58e85;
+      --ok: #7fc89b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      background: radial-gradient(circle at 50% 0%, #262b34 0%, var(--bg) 55%);
+      color: var(--text);
+      padding: max(20px, env(safe-area-inset-top)) 16px max(28px, env(safe-area-inset-bottom));
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+    }
+    main {
+      width: 100%;
+      max-width: 520px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    header {
+      text-align: center;
+      padding: 16px 8px 6px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.7rem;
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      margin: 0;
+      color: var(--dim);
+      font-size: 0.92rem;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .card.highlight {
+      border-color: var(--accent);
+    }
+    .ver-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .ver-badge {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: var(--dim);
+    }
+    .notes {
+      background: rgba(0, 0, 0, 0.25);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 0.92rem;
+      line-height: 1.5;
+      white-space: pre-wrap;
+      margin: 0;
+    }
+    .btn {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 52px;
+      padding: 12px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.05rem;
+      background: var(--accent);
+      color: #18140c;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.08s ease, opacity 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn.secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--line);
+      font-size: 0.92rem;
+      min-height: 44px;
+    }
+    .btn[aria-disabled="true"] {
+      opacity: 0.45;
+      pointer-events: none;
+    }
+    h2 {
+      margin: 0;
+      font-size: 1rem;
+      color: var(--accent);
+    }
+    ul, ol {
+      margin: 0;
+      padding-left: 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.9rem;
+      line-height: 1.5;
+      color: #d6dbe3;
+    }
+    .warn {
+      color: var(--bad);
+      font-weight: 600;
+    }
+    .hash {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 0.72rem;
+      color: var(--dim);
+      word-break: break-all;
+    }
+    .status {
+      font-size: 0.85rem;
+      color: var(--dim);
+      text-align: center;
+    }
+    .status.ok { color: var(--ok); }
+    .status.bad { color: var(--bad); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>무협 RPG (시험판)</h1>
+      <p class="sub">안드로이드 휴대폰 · 태블릿 전용 배포 페이지</p>
+    </header>
+
+    <section class="card highlight" aria-live="polite">
+      <div class="ver-row">
+        <span class="ver-badge" id="ver">불러오는 중…</span>
+        <span class="meta" id="meta"></span>
+      </div>
+      <p class="notes" id="notes">최신 버전 정보를 확인하고 있습니다.</p>
+      <a class="btn" id="dl" href="#" aria-disabled="true">APK 다운로드 (안드로이드)</a>
+      <a class="btn secondary" id="gh" href="https://github.com/illo-0702/wuxia-rpg-release/releases" target="_blank" rel="noopener">이전 버전 보기 (GitHub Releases)</a>
+      <div class="hash" id="hash"></div>
+      <div class="status" id="status"></div>
+    </section>
+
+    <section class="card">
+      <h2>설치 · 업데이트 방법</h2>
+      <ol>
+        <li>위 <strong>APK 다운로드</strong> 버튼을 눌러 파일을 받습니다.</li>
+        <li>다운로드한 APK를 열고, 처음이라면 <strong>이 출처의 앱 설치 허용</strong>을 켭니다.</li>
+        <li><span class="warn">기존 앱을 지우지 말고 그대로 덮어쓰기 설치하세요.</span> 삭제 후 재설치하면 저장 데이터가 사라집니다.</li>
+        <li>안드로이드 7.0 이상, 64비트(arm64) 기기에서 실행됩니다.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>안내</h2>
+      <ul>
+        <li>게임은 <strong>오프라인</strong>으로 실행되며, VPN(NordVPN 등)과 무관하게 플레이됩니다.</li>
+        <li>인터넷에 연결된 상태로 게임을 켜면 새 버전을 자동으로 확인해 알림 팝업을 띄웁니다.</li>
+        <li>아이폰 · 아이패드용은 현재 제공되지 않습니다.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script>
+    (async () => {
+      const verEl = document.getElementById("ver");
+      const metaEl = document.getElementById("meta");
+      const notesEl = document.getElementById("notes");
+      const dlEl = document.getElementById("dl");
+      const hashEl = document.getElementById("hash");
+      const statusEl = document.getElementById("status");
+
+      const fmtSize = (b) => b ? `${(b / 1048576).toFixed(1)} MB` : "";
+      const fmtDate = (iso) => {
+        if (!iso) return "";
+        const d = new Date(iso);
+        if (isNaN(d)) return iso;
+        return d.toLocaleString("ko-KR", {
+          year: "numeric", month: "2-digit", day: "2-digit",
+          hour: "2-digit", minute: "2-digit"
+        });
+      };
+
+      try {
+        const res = await fetch(`./latest.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const info = await res.json();
+
+        verEl.textContent = `v${info.versionName} (빌드 #${info.versionCode})`;
+        metaEl.textContent = [fmtDate(info.releasedAt), fmtSize(info.sizeBytes)].filter(Boolean).join(" · ");
+        notesEl.textContent = info.notes || "업데이트 안내가 없습니다.";
+        dlEl.href = info.apkUrl;
+        dlEl.removeAttribute("aria-disabled");
+        dlEl.textContent = `APK 다운로드${info.sizeBytes ? ` (${fmtSize(info.sizeBytes)})` : ""}`;
+        if (info.sha256) hashEl.textContent = `SHA-256: ${info.sha256}`;
+        statusEl.textContent = "최신 버전을 불러왔습니다.";
+        statusEl.className = "status ok";
+      } catch (err) {
+        verEl.textContent = "버전 정보를 불러오지 못했습니다";
+        notesEl.textContent = "잠시 후 새로고침하거나 아래 GitHub Releases에서 직접 받아 주세요.";
+        statusEl.textContent = `오류: ${err.message}`;
+        statusEl.className = "status bad";
+      }
+    })();
+  </script>
+</body>
+</html>
