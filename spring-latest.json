@@ -1,0 +1,14 @@
+{
+  "versionCode": 6,
+  "versionName": "0.3.1",
+  "packageName": "dev.local.wuxiarpg.springmvp",
+  "releasedAt": "2026-12-29T22:07:37+09:00",
+  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.3.1/spring-mvp-android.apk",
+  "pageUrl": "https://illo-0702.github.io/wuxia-rpg-release/",
+  "sizeBytes": 190106654,
+  "sha256": "357fabb6786119d9348f0bf5b79284bba47f0a9e6b8506483e38d571019b734a",
+  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.3.1/spring-mvp-windows-x64.zip",
+  "pcSizeBytes": 162559421,
+  "pcSha256": "1e99c34640c9a26339e1e5b9d68f21575bbb6959537341b0dd5ee87d8d3e3f09",
+  "notes": "의뢰를 누르면 목표나 보고할 사람에게 자동으로 걸어갑니다. 직접 움직이면 멈춥니다."
+}
