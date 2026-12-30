@@ -1,14 +1,14 @@
 {
-  "versionCode": 8,
-  "versionName": "0.3.3",
+  "versionCode": 10,
+  "versionName": "0.3.5",
   "packageName": "dev.local.wuxiarpg.springmvp",
-  "releasedAt": "2026-12-30T09:09:44+09:00",
-  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.3.3/spring-mvp-android.apk",
+  "releasedAt": "2026-12-30T11:40:58+09:00",
+  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.3.5/spring-mvp-android.apk",
   "pageUrl": "https://illo-0702.github.io/wuxia-rpg-release/",
-  "sizeBytes": 191872105,
-  "sha256": "e7d7b6ceba627b4972bea38da87e7c88c1ca9bbd119e828de9533ee30dddcdbc",
-  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.3.3/spring-mvp-windows-x64.zip",
-  "pcSizeBytes": 162884926,
-  "pcSha256": "28b72724a6769312851d763b65db49814604ffcfa52204a363689fea3a4dbbe7",
-  "notes": "시점은 멀리·기본·가까이 세 단계입니다. 초심촌은 의뢰를 마친 구역만 밝아집니다. 대화와 의뢰에는 한지 색을, 전투 화면에는 청록색을 적용했습니다."
+  "sizeBytes": 194096625,
+  "sha256": "b7047670457b45f8c4cc14da040e159595ec20761d1e213700c4987f4fc9e2f5",
+  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.3.5/spring-mvp-windows-x64.zip",
+  "pcSizeBytes": 164922033,
+  "pcSha256": "79ac2fccddfd68eae280a1edeed926605307bf33ffa8d9f29090399ecdd61c3a",
+  "notes": "초심촌이 이야기대로 바뀝니다. 끈끈이로 막힌 우물, 부서진 다리, 지붕이 뚫린 피난민 집, 닫힌 장터를 의뢰로 고치면 눈앞에서 고쳐진 모습이 됩니다."
 }
