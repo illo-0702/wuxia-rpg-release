@@ -1,14 +1,14 @@
 {
-  "versionCode": 7,
-  "versionName": "0.3.2",
+  "versionCode": 8,
+  "versionName": "0.3.3",
   "packageName": "dev.local.wuxiarpg.springmvp",
-  "releasedAt": "2026-12-29T23:13:54+09:00",
-  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.3.2/spring-mvp-android.apk",
+  "releasedAt": "2026-12-30T09:09:44+09:00",
+  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.3.3/spring-mvp-android.apk",
   "pageUrl": "https://illo-0702.github.io/wuxia-rpg-release/",
-  "sizeBytes": 190262377,
-  "sha256": "abc1058638f32645e82f1f5df62194b694972360386916760d38478d12491129",
-  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.3.2/spring-mvp-windows-x64.zip",
-  "pcSizeBytes": 162738363,
-  "pcSha256": "6340ce1fc9017c6e3e6ea8bbe5f45527d9174b9791c4e8eefc9eaedc37c5e8ca",
-  "notes": "의뢰를 다시 누르면 이동을 멈춥니다. 첫 이야기와 입문 의뢰 17개의 대사를 다듬고 안드로이드 첫 화면에 업데이트 확인을 추가했습니다."
+  "sizeBytes": 191872105,
+  "sha256": "e7d7b6ceba627b4972bea38da87e7c88c1ca9bbd119e828de9533ee30dddcdbc",
+  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.3.3/spring-mvp-windows-x64.zip",
+  "pcSizeBytes": 162884926,
+  "pcSha256": "28b72724a6769312851d763b65db49814604ffcfa52204a363689fea3a4dbbe7",
+  "notes": "시점은 멀리·기본·가까이 세 단계입니다. 초심촌은 의뢰를 마친 구역만 밝아집니다. 대화와 의뢰에는 한지 색을, 전투 화면에는 청록색을 적용했습니다."
 }
