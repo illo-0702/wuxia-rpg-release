@@ -1,14 +1,14 @@
 {
-  "versionCode": 10,
-  "versionName": "0.3.5",
+  "versionCode": 11,
+  "versionName": "0.3.6",
   "packageName": "dev.local.wuxiarpg.springmvp",
-  "releasedAt": "2026-12-30T11:40:58+09:00",
-  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.3.5/spring-mvp-android.apk",
+  "releasedAt": "2026-12-31T10:02:13+09:00",
+  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.3.6/spring-mvp-android.apk",
   "pageUrl": "https://illo-0702.github.io/wuxia-rpg-release/",
-  "sizeBytes": 194096625,
-  "sha256": "b7047670457b45f8c4cc14da040e159595ec20761d1e213700c4987f4fc9e2f5",
-  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.3.5/spring-mvp-windows-x64.zip",
-  "pcSizeBytes": 164922033,
-  "pcSha256": "79ac2fccddfd68eae280a1edeed926605307bf33ffa8d9f29090399ecdd61c3a",
-  "notes": "초심촌이 이야기대로 바뀝니다. 끈끈이로 막힌 우물, 부서진 다리, 지붕이 뚫린 피난민 집, 닫힌 장터를 의뢰로 고치면 눈앞에서 고쳐진 모습이 됩니다."
+  "sizeBytes": 195976689,
+  "sha256": "0b141ce24970416ff71f2640572e2471455971edc054541daa930020d8b84047",
+  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.3.6/spring-mvp-windows-x64.zip",
+  "pcSizeBytes": 166738118,
+  "pcSha256": "10c0a015418e16de24b4dc48bc49479322b0291635310336bd3d4336e2d47935",
+  "notes": "초심촌의 망가진 자리와 고친 자리가 훨씬 또렷해졌습니다. 떨어진 쇳덩이가 식지 않은 채 빛나고, 고치고 나면 그 자리에 사람 사는 모습이 돌아옵니다."
 }
