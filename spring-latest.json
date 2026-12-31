@@ -1,14 +1,14 @@
 {
-  "versionCode": 16,
-  "versionName": "0.4.1",
+  "versionCode": 17,
+  "versionName": "0.5.0",
   "packageName": "dev.local.wuxiarpg.springmvp",
-  "releasedAt": "2026-12-31T18:54:00+09:00",
-  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.4.1/spring-mvp-android.apk",
+  "releasedAt": "2026-12-31T21:20:29+09:00",
+  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.5.0/spring-mvp-android.apk",
   "pageUrl": "https://illo-0702.github.io/wuxia-rpg-release/",
-  "sizeBytes": 208387077,
-  "sha256": "d721e788b38c48103c152c8192cf818ce97ec15e11b2e80700c6c46dfa4040f7",
-  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.4.1/spring-mvp-windows-x64.zip",
-  "pcSizeBytes": 179178261,
-  "pcSha256": "e4663b4abaa0ba409c5509ba934846d26ce6fb53cbd19360085eed1ffcd7c0ba",
-  "notes": "길 안내판을 새로 그리고, 걸을 때 떨리던 것을 고쳤습니다. 이제 캐릭터 발밑 한자리에 있고 바늘만 돕니다."
+  "sizeBytes": 210870285,
+  "sha256": "b7e66a6c53f57140ddcc0168d0f1a03132fa2ab6a9365637125cf5dd95a0e607",
+  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.5.0/spring-mvp-windows-x64.zip",
+  "pcSizeBytes": 181439055,
+  "pcSha256": "67497c460dfa93c724ee447c85bbb9805fc8d3ab909b15893dfe7da779f7dd13",
+  "notes": "시작 화면을 새로 만들었습니다: 움직이는 봄 마을, 새 로고와 메뉴, 인물을 돌려 보며 고르는 인물 만들기"
 }
