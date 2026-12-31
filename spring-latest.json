@@ -1,14 +1,14 @@
 {
-  "versionCode": 13,
-  "versionName": "0.3.8",
+  "versionCode": 14,
+  "versionName": "0.3.9",
   "packageName": "dev.local.wuxiarpg.springmvp",
-  "releasedAt": "2026-12-31T12:23:42+09:00",
-  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.3.8/spring-mvp-android.apk",
+  "releasedAt": "2026-12-31T13:05:51+09:00",
+  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.3.9/spring-mvp-android.apk",
   "pageUrl": "https://illo-0702.github.io/wuxia-rpg-release/",
-  "sizeBytes": 197221873,
-  "sha256": "2c7a0492b89102a1f2b61bc2d02ed1bd5cb66b0d0c9975916da462075d9a6c8a",
-  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.3.8/spring-mvp-windows-x64.zip",
-  "pcSizeBytes": 168686480,
-  "pcSha256": "a683f55a3e1c18b857576a316bf788d96de775226d3e346c1061bc3f39edebcb",
-  "notes": "하늘에서 떨어진 쇳덩이 네 개가 저마다 다른 모습이 되었습니다. 우물가에는 볼트, 다리 곁에는 찢긴 쇠관, 피난민 집에는 너트, 장터에는 톱니바퀴입니다."
+  "sizeBytes": 197225969,
+  "sha256": "34cda0935f28f2291ca4d3420dd481b87e59f0103d779255f1a7f084c5b08306",
+  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.3.9/spring-mvp-windows-x64.zip",
+  "pcSizeBytes": 168686486,
+  "pcSha256": "5366067dc8d61cd994779d5293bd011e57e0a4a557b7ed5e30537a0698ef8349",
+  "notes": "휴대폰을 세워 들고 할 때 획득 알림이 「시점」 단추를 덮던 문제를 고쳤습니다. 이제 알림이 단추 옆으로 비켜 섭니다."
 }
