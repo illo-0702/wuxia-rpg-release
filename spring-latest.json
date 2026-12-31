@@ -1,14 +1,14 @@
 {
-  "versionCode": 14,
-  "versionName": "0.3.9",
+  "versionCode": 15,
+  "versionName": "0.4.0",
   "packageName": "dev.local.wuxiarpg.springmvp",
-  "releasedAt": "2026-12-31T13:05:51+09:00",
-  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.3.9/spring-mvp-android.apk",
+  "releasedAt": "2026-12-31T16:56:16+09:00",
+  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.4.0/spring-mvp-android.apk",
   "pageUrl": "https://illo-0702.github.io/wuxia-rpg-release/",
-  "sizeBytes": 197225969,
-  "sha256": "34cda0935f28f2291ca4d3420dd481b87e59f0103d779255f1a7f084c5b08306",
-  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.3.9/spring-mvp-windows-x64.zip",
-  "pcSizeBytes": 168686486,
-  "pcSha256": "5366067dc8d61cd994779d5293bd011e57e0a4a557b7ed5e30537a0698ef8349",
-  "notes": "휴대폰을 세워 들고 할 때 획득 알림이 「시점」 단추를 덮던 문제를 고쳤습니다. 이제 알림이 단추 옆으로 비켜 섭니다."
+  "sizeBytes": 208350213,
+  "sha256": "c8d6304f0a8face9a06106f37c7b934f8b1663268cd1757932e885529b02070e",
+  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.4.0/spring-mvp-windows-x64.zip",
+  "pcSizeBytes": 179168436,
+  "pcSha256": "f983abebd5f5bb0af4b6eb10463e77ee12d7c63c026e81e23f7a7539e46708ed",
+  "notes": "창과 아이콘을 한지 느낌으로 새로 그리고, 몬스터 15종의 모습과 여는 이야기 그림, 앱 아이콘을 바꿨습니다. 어려운 말과 가려지던 화면도 고쳤습니다."
 }

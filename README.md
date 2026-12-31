@@ -6,3 +6,6 @@ PC와 안드로이드용 초심촌 시험판, 웹 게임을 제공합니다. 안
 - 웹 플레이 및 다운로드 페이지: https://illo-0702.github.io/wuxia-rpg-release/
 - 초심촌 시험판 업데이트 정보 https://illo-0702.github.io/wuxia-rpg-release/spring-latest.json
 - 별도 일반판 업데이트 정보: https://illo-0702.github.io/wuxia-rpg-release/latest.json
+- 초심촌·청풍평원 몬스터 목록: https://illo-0702.github.io/wuxia-rpg-release/monsters/
+
+가장 새로운 판: 0.4.0 (2026-12-31) · 새 창과 아이콘, 몬스터 15종, 여는 이야기 그림, 새 앱 아이콘
