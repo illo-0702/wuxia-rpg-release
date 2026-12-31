@@ -1,14 +1,14 @@
 {
-  "versionCode": 19,
-  "versionName": "0.5.2",
+  "versionCode": 20,
+  "versionName": "0.6.0",
   "packageName": "dev.local.wuxiarpg.springmvp",
-  "releasedAt": "2027-01-01T00:47:30+09:00",
-  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.5.2/spring-mvp-android.apk",
+  "releasedAt": "2027-01-01T06:08:11+09:00",
+  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.6.0/spring-mvp-android.apk",
   "pageUrl": "https://illo-0702.github.io/wuxia-rpg-release/",
-  "sizeBytes": 211209352,
-  "sha256": "9f6169fdc68f89cf61b6013656e2ad28c5ccc08d055fef0c4354babd1f9f4eec",
-  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.5.2/spring-mvp-windows-x64.zip",
-  "pcSizeBytes": 181617109,
-  "pcSha256": "ea0b1f11e003f45e777b294f63ce31d6e4b100b3e52c961fd616febed5a1690b",
-  "notes": "때리는 손맛을 새로 만들었습니다. 멈칫, 번쩍, 밀림, 파편, 묵직한 소리"
+  "sizeBytes": 212913433,
+  "sha256": "33a8490d85dc698a33309ce601611e61df8fe110b7a58f4f3238e4f7a1548a85",
+  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.6.0/spring-mvp-windows-x64.zip",
+  "pcSizeBytes": 180831883,
+  "pcSha256": "75cb99f96edaf9b3e9b042d4a750f347028b9be0ef26c822c89334ca12091af7",
+  "notes": "첫 화면이 실제 게임 장면으로 바뀌고, START 하나로 바로 시작합니다. 경지 100까지 다듬은 첫 완성판입니다"
 }

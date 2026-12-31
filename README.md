@@ -8,4 +8,4 @@ PC와 안드로이드용 초심촌 시험판, 웹 게임을 제공합니다. 안
 - 별도 일반판 업데이트 정보: https://illo-0702.github.io/wuxia-rpg-release/latest.json
 - 초심촌·청풍평원 몬스터 목록: https://illo-0702.github.io/wuxia-rpg-release/monsters/
 
-가장 새로운 판: 0.5.2 (2027-01-01) · 때리는 손맛(멈춤, 번쩍임, 밀림, 파편, 소리, 마지막 한 방)
+가장 새로운 판: 0.6.0 (2027-01-01) · START 하나로 시작, 초식 연출, 새 몬스터 15종, 경지 100 마무리
