@@ -1,14 +1,14 @@
 {
-  "versionCode": 17,
-  "versionName": "0.5.0",
+  "versionCode": 18,
+  "versionName": "0.5.1",
   "packageName": "dev.local.wuxiarpg.springmvp",
-  "releasedAt": "2026-12-31T21:20:29+09:00",
-  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.5.0/spring-mvp-android.apk",
+  "releasedAt": "2026-12-31T23:15:06+09:00",
+  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.5.1/spring-mvp-android.apk",
   "pageUrl": "https://illo-0702.github.io/wuxia-rpg-release/",
-  "sizeBytes": 210870285,
-  "sha256": "b7e66a6c53f57140ddcc0168d0f1a03132fa2ab6a9365637125cf5dd95a0e607",
-  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.5.0/spring-mvp-windows-x64.zip",
-  "pcSizeBytes": 181439055,
-  "pcSha256": "67497c460dfa93c724ee447c85bbb9805fc8d3ab909b15893dfe7da779f7dd13",
-  "notes": "시작 화면을 새로 만들었습니다: 움직이는 봄 마을, 새 로고와 메뉴, 인물을 돌려 보며 고르는 인물 만들기"
+  "sizeBytes": 211018137,
+  "sha256": "404dbba5ef1979f2d71c1ee637bfe9dd5711eb45d1627348676c62fab0f7500e",
+  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.5.1/spring-mvp-windows-x64.zip",
+  "pcSizeBytes": 181557505,
+  "pcSha256": "6e9c5031d12d20f97d2167a5ae313a5c7e5fb7717f1de7cc53d20c2ac4f8462c",
+  "notes": "게임을 켜면 고도 로고, ILLO 로고, 불러오는 화면, 제목 순서로 나옵니다"
 }
