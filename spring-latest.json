@@ -1,14 +1,14 @@
 {
-  "versionCode": 21,
-  "versionName": "0.7.0",
+  "versionCode": 22,
+  "versionName": "0.7.1",
   "packageName": "dev.local.wuxiarpg.springmvp",
-  "releasedAt": "2027-01-01T09:56:26+09:00",
-  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.7.0/spring-mvp-android.apk",
+  "releasedAt": "2027-01-01T11:57:09+09:00",
+  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.7.1/spring-mvp-android.apk",
   "pageUrl": "https://illo-0702.github.io/wuxia-rpg-release/",
-  "sizeBytes": 217358481,
-  "sha256": "1f91fe9e36461d84a8f82a72e2412923c6131ad6a1c9d4d03d88fe5a0bad6f8d",
-  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.7.0/spring-mvp-windows-x64.zip",
-  "pcSizeBytes": 183481995,
-  "pcSha256": "14c7db9bfc8db9250908eefa75d2a0337b77c698fe79b7fd825a2495aab67d68",
-  "notes": "화면 전체를 나무 액자와 한지, 현판으로 만든 입체 디자인으로 바꿨습니다. 첫 화면 단추는 「시작」입니다"
+  "sizeBytes": 219529361,
+  "sha256": "073ad9537ab3415cca245a12905856096ecda9b6fb5670e5b5ba793b9c2c45ae",
+  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.7.1/spring-mvp-windows-x64.zip",
+  "pcSizeBytes": 183661736,
+  "pcSha256": "1b048cadd6735dae4c0079da0617c535eea4b7539d45f6d4db14943e5a122fbe",
+  "notes": "휴대폰 싸움 화면을 새로 짰습니다. 큰 판을 걷어 내고 얼굴과 얇은 막대로 줄여, 싸움이 벌어지는 가운데가 훤히 보입니다"
 }
