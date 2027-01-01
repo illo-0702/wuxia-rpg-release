@@ -1,14 +1,14 @@
 {
-  "versionCode": 20,
-  "versionName": "0.6.0",
+  "versionCode": 21,
+  "versionName": "0.7.0",
   "packageName": "dev.local.wuxiarpg.springmvp",
-  "releasedAt": "2027-01-01T06:08:11+09:00",
-  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.6.0/spring-mvp-android.apk",
+  "releasedAt": "2027-01-01T09:56:26+09:00",
+  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.7.0/spring-mvp-android.apk",
   "pageUrl": "https://illo-0702.github.io/wuxia-rpg-release/",
-  "sizeBytes": 212913433,
-  "sha256": "33a8490d85dc698a33309ce601611e61df8fe110b7a58f4f3238e4f7a1548a85",
-  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.6.0/spring-mvp-windows-x64.zip",
-  "pcSizeBytes": 180831883,
-  "pcSha256": "75cb99f96edaf9b3e9b042d4a750f347028b9be0ef26c822c89334ca12091af7",
-  "notes": "첫 화면이 실제 게임 장면으로 바뀌고, START 하나로 바로 시작합니다. 경지 100까지 다듬은 첫 완성판입니다"
+  "sizeBytes": 217358481,
+  "sha256": "1f91fe9e36461d84a8f82a72e2412923c6131ad6a1c9d4d03d88fe5a0bad6f8d",
+  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.7.0/spring-mvp-windows-x64.zip",
+  "pcSizeBytes": 183481995,
+  "pcSha256": "14c7db9bfc8db9250908eefa75d2a0337b77c698fe79b7fd825a2495aab67d68",
+  "notes": "화면 전체를 나무 액자와 한지, 현판으로 만든 입체 디자인으로 바꿨습니다. 첫 화면 단추는 「시작」입니다"
 }
