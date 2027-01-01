@@ -1,14 +1,14 @@
 {
-  "versionCode": 25,
-  "versionName": "0.8.2",
+  "versionCode": 26,
+  "versionName": "0.8.3",
   "packageName": "dev.local.wuxiarpg.springmvp",
-  "releasedAt": "2027-01-01T22:23:35+09:00",
-  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.2/spring-mvp-android.apk",
+  "releasedAt": "2027-01-01T23:18:07+09:00",
+  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.3/spring-mvp-android.apk",
   "pageUrl": "https://illo-0702.github.io/wuxia-rpg-release/",
   "sizeBytes": 224658596,
-  "sha256": "484cb73f8f4578a2babac31195d76407bde15f7a873913fb0636cb2e832269a8",
-  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.2/spring-mvp-windows-x64.zip",
-  "pcSizeBytes": 190094052,
-  "pcSha256": "ff6595e349a2a7955ccc5d1291463584a83683399031937b8e09d7d8e3d60554",
-  "notes": "첫 지역의 이름을 새로 짓고, 명소 여섯 곳에 깃발 대신 진짜 볼거리를 세웠습니다"
+  "sha256": "b7cd12d4d43e674ee0f2847f98dc231ca9d65e9b9c30f616375e18f4783245fb",
+  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.3/spring-mvp-windows-x64.zip",
+  "pcSizeBytes": 190094360,
+  "pcSha256": "5385558693a5dd6d56e95aa9c233ae9762231fbce1984dcc43a0a096aef37a3f",
+  "notes": "첫 지역이 「유춘촌」과 「낙영평원」이 되었습니다. 봄이 머무는 마을, 꽃잎이 흩날리는 들판입니다"
 }
