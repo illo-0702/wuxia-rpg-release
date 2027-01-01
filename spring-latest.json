@@ -1,14 +1,14 @@
 {
-  "versionCode": 24,
-  "versionName": "0.8.1",
+  "versionCode": 25,
+  "versionName": "0.8.2",
   "packageName": "dev.local.wuxiarpg.springmvp",
-  "releasedAt": "2027-01-01T22:00:31+09:00",
-  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.1/spring-mvp-android.apk",
+  "releasedAt": "2027-01-01T22:23:35+09:00",
+  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.2/spring-mvp-android.apk",
   "pageUrl": "https://illo-0702.github.io/wuxia-rpg-release/",
-  "sizeBytes": 224572506,
-  "sha256": "0ef73c1f5a6006fadd98efe99bcc21e1f8dd3f7b41fc573ddac822f5da52fbc0",
-  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.1/spring-mvp-windows-x64.zip",
-  "pcSizeBytes": 190075704,
-  "pcSha256": "e5b676c5ee3317a30e63fd4e57e4d0dea19d00e6ee2571813afc6b1cbcd51925",
-  "notes": "큰 단추 하나로 치고, 말을 걸고, 캐고, 줍습니다. 휴대폰에서는 그 단추를 밀어 도약·회피·막기를 할 수 있습니다"
+  "sizeBytes": 224658596,
+  "sha256": "484cb73f8f4578a2babac31195d76407bde15f7a873913fb0636cb2e832269a8",
+  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.2/spring-mvp-windows-x64.zip",
+  "pcSizeBytes": 190094052,
+  "pcSha256": "ff6595e349a2a7955ccc5d1291463584a83683399031937b8e09d7d8e3d60554",
+  "notes": "첫 지역의 이름을 새로 짓고, 명소 여섯 곳에 깃발 대신 진짜 볼거리를 세웠습니다"
 }
