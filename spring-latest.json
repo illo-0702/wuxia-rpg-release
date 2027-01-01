@@ -1,14 +1,14 @@
 {
-  "versionCode": 23,
-  "versionName": "0.8.0",
+  "versionCode": 24,
+  "versionName": "0.8.1",
   "packageName": "dev.local.wuxiarpg.springmvp",
-  "releasedAt": "2027-01-01T17:02:35+09:00",
-  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.0/spring-mvp-android.apk",
+  "releasedAt": "2027-01-01T22:00:31+09:00",
+  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.1/spring-mvp-android.apk",
   "pageUrl": "https://illo-0702.github.io/wuxia-rpg-release/",
-  "sizeBytes": 220378202,
-  "sha256": "c47635040b4f02032bcceb16f472b19c3c7b5e37ca6a35bc0ba47d26a6ac5f98",
-  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.0/spring-mvp-windows-x64.zip",
-  "pcSizeBytes": 183577513,
-  "pcSha256": "9b313b362424afb97a5a61cba8dd3c5b2b797f9b74da847479c3beece8b59a03",
-  "notes": "인물의 모든 움직임을 다시 만들고, 화면 전체를 나무에서 한지로 바꿨습니다. 첫 지역은 어둠에서 시작해 마을을 고칠수록 밝아집니다"
+  "sizeBytes": 224572506,
+  "sha256": "0ef73c1f5a6006fadd98efe99bcc21e1f8dd3f7b41fc573ddac822f5da52fbc0",
+  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.1/spring-mvp-windows-x64.zip",
+  "pcSizeBytes": 190075704,
+  "pcSha256": "e5b676c5ee3317a30e63fd4e57e4d0dea19d00e6ee2571813afc6b1cbcd51925",
+  "notes": "큰 단추 하나로 치고, 말을 걸고, 캐고, 줍습니다. 휴대폰에서는 그 단추를 밀어 도약·회피·막기를 할 수 있습니다"
 }
