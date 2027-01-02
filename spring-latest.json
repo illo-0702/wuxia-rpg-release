@@ -1,14 +1,14 @@
 {
-  "versionCode": 31,
-  "versionName": "0.8.8",
+  "versionCode": 32,
+  "versionName": "0.8.9",
   "packageName": "dev.local.wuxiarpg.springmvp",
-  "releasedAt": "2027-01-02T17:18:54+09:00",
-  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.8/spring-mvp-android.apk",
+  "releasedAt": "2027-01-02T22:12:44+09:00",
+  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.9/spring-mvp-android.apk",
   "pageUrl": "https://illo-0702.github.io/wuxia-rpg-release/",
-  "sizeBytes": 234829516,
-  "sha256": "d5871e1b8934e9981c174ab1c4e5a42ce74c7b8a15115aab6a00d517ebb94fbc",
-  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.8/spring-mvp-windows-x64.zip",
-  "pcSizeBytes": 222260795,
-  "pcSha256": "d1d3bd307191e6bb1946ac10523b26eafe3b9f9a5c0fd53b933a515194a9d587",
-  "notes": "대검은 이제 두 손으로 쥡니다"
+  "sizeBytes": 236236238,
+  "sha256": "2ed97683c67921e12f9827e6492f986af840a937fdbd97ff55a31f3f138d6ea4",
+  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.9/spring-mvp-windows-x64.zip",
+  "pcSizeBytes": 222492149,
+  "pcSha256": "b48e1237cc375db22c4b1630697a1f748016411d165b4542ece0891674798547",
+  "notes": "화면을 미니멀하게 바꾸고, 제작 막대가 화면 한가운데에서 차오릅니다"
 }
