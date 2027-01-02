@@ -1,14 +1,14 @@
 {
-  "versionCode": 32,
-  "versionName": "0.8.9",
+  "versionCode": 33,
+  "versionName": "0.8.10",
   "packageName": "dev.local.wuxiarpg.springmvp",
-  "releasedAt": "2027-01-02T22:12:44+09:00",
-  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.9/spring-mvp-android.apk",
+  "releasedAt": "2027-01-02T22:52:47+09:00",
+  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.10/spring-mvp-android.apk",
   "pageUrl": "https://illo-0702.github.io/wuxia-rpg-release/",
-  "sizeBytes": 236236238,
-  "sha256": "2ed97683c67921e12f9827e6492f986af840a937fdbd97ff55a31f3f138d6ea4",
-  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.9/spring-mvp-windows-x64.zip",
-  "pcSizeBytes": 222492149,
-  "pcSha256": "b48e1237cc375db22c4b1630697a1f748016411d165b4542ece0891674798547",
-  "notes": "화면을 미니멀하게 바꾸고, 제작 막대가 화면 한가운데에서 차오릅니다"
+  "sizeBytes": 236343014,
+  "sha256": "a0a713fa11cd4cbdda672be90f66002181057d77310f1ce9479777ecbde96afe",
+  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.10/spring-mvp-windows-x64.zip",
+  "pcSizeBytes": 222559016,
+  "pcSha256": "76c6cdffc83bde976193ce5d3b940fdbd4a538aa9b9b628a49f2cbbf3dfe0d5d",
+  "notes": "질주하면 등 뒤로 바람이 일고, 머리가 흩날리고, 바람 소리가 아주 작게 납니다"
 }
