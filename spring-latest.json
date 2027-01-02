@@ -1,14 +1,14 @@
 {
-  "versionCode": 29,
-  "versionName": "0.8.6",
+  "versionCode": 30,
+  "versionName": "0.8.7",
   "packageName": "dev.local.wuxiarpg.springmvp",
-  "releasedAt": "2027-01-02T10:38:01+09:00",
-  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.6/spring-mvp-android.apk",
+  "releasedAt": "2027-01-02T12:16:25+09:00",
+  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.7/spring-mvp-android.apk",
   "pageUrl": "https://illo-0702.github.io/wuxia-rpg-release/",
-  "sizeBytes": 225973601,
-  "sha256": "4eee5cb6aff6ee0d86efceb8a411db980779e49e3093f1832ec61851893eae65",
-  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.6/spring-mvp-windows-x64.zip",
-  "pcSizeBytes": 191009096,
-  "pcSha256": "ba5933d3a8375a8e39e6169a56f766f0d9a68eff105260fadfe7bb6f9c872ec7",
-  "notes": "움직임을 가다듬고, 작은 지도를 고정하고, 캘 수 있는 나무와 광석을 또렷하게 그렸습니다"
+  "sizeBytes": 234300987,
+  "sha256": "bb74be48d03dcd46cad1639ae1aab11a8bddc56f19530352c1016e54f65a76d9",
+  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.7/spring-mvp-windows-x64.zip",
+  "pcSizeBytes": 219078374,
+  "pcSha256": "46e2b5b8f6594736cb5cf69a2acd206d5028db5bf3264b96ddf94cecc2dd8711",
+  "notes": "몬스터 열두 마리를 주인공 수준으로 새로 빚었습니다"
 }
