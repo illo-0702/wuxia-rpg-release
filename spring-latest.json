@@ -1,14 +1,14 @@
 {
-  "versionCode": 33,
-  "versionName": "0.8.10",
+  "versionCode": 34,
+  "versionName": "0.8.11",
   "packageName": "dev.local.wuxiarpg.springmvp",
-  "releasedAt": "2027-01-02T22:52:47+09:00",
-  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.10/spring-mvp-android.apk",
+  "releasedAt": "2027-01-02T23:56:20+09:00",
+  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.11/spring-mvp-android.apk",
   "pageUrl": "https://illo-0702.github.io/wuxia-rpg-release/",
-  "sizeBytes": 236343014,
-  "sha256": "a0a713fa11cd4cbdda672be90f66002181057d77310f1ce9479777ecbde96afe",
-  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.10/spring-mvp-windows-x64.zip",
-  "pcSizeBytes": 222559016,
-  "pcSha256": "76c6cdffc83bde976193ce5d3b940fdbd4a538aa9b9b628a49f2cbbf3dfe0d5d",
-  "notes": "질주하면 등 뒤로 바람이 일고, 머리가 흩날리고, 바람 소리가 아주 작게 납니다"
+  "sizeBytes": 236400427,
+  "sha256": "9fd4f0aa5bc85043128f315ef83f66dbff098a6dc56289e94e033d4dfeeb2c05",
+  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.11/spring-mvp-windows-x64.zip",
+  "pcSizeBytes": 222560176,
+  "pcSha256": "c8bb9f645602a398141c8ba1352245bb3f61c00f63277710da9635eec03f3164",
+  "notes": "의뢰를 마치면 빛이 번지며 마을이 천천히 밝아지고, 화면이 살짝 움직입니다"
 }
