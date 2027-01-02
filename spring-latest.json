@@ -1,14 +1,14 @@
 {
-  "versionCode": 28,
-  "versionName": "0.8.5",
+  "versionCode": 29,
+  "versionName": "0.8.6",
   "packageName": "dev.local.wuxiarpg.springmvp",
-  "releasedAt": "2027-01-02T09:37:29+09:00",
-  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.5/spring-mvp-android.apk",
+  "releasedAt": "2027-01-02T10:38:01+09:00",
+  "apkUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.6/spring-mvp-android.apk",
   "pageUrl": "https://illo-0702.github.io/wuxia-rpg-release/",
-  "sizeBytes": 225887585,
-  "sha256": "422646c3ab76ad197bb9c873ceeb612349b4a3a20511834108972d0c18299e8b",
-  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.5/spring-mvp-windows-x64.zip",
-  "pcSizeBytes": 190983144,
-  "pcSha256": "93938f6c544ff6e24d5a719ea77fb88b41c4ddab8b643c4c019c5228f1ad43b4",
-  "notes": "무공 그림과 지도를 한지와 먹으로 다시 맞추고, 어색한 문장을 고쳤습니다"
+  "sizeBytes": 225973601,
+  "sha256": "4eee5cb6aff6ee0d86efceb8a411db980779e49e3093f1832ec61851893eae65",
+  "pcUrl": "https://github.com/illo-0702/wuxia-rpg-release/releases/download/spring-mvp-v0.8.6/spring-mvp-windows-x64.zip",
+  "pcSizeBytes": 191009096,
+  "pcSha256": "ba5933d3a8375a8e39e6169a56f766f0d9a68eff105260fadfe7bb6f9c872ec7",
+  "notes": "움직임을 가다듬고, 작은 지도를 고정하고, 캘 수 있는 나무와 광석을 또렷하게 그렸습니다"
 }
